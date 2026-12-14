@@ -7,8 +7,8 @@ import { Youtube } from "lucide-react"
 import { FaSpotify } from "react-icons/fa"
 
 const streamingPlatforms = [
-  { name: "YouTube", icon: Youtube, href: "https://youtu.be/OFQ-psznRzU?list=RDOFQ-psznRzU" },
-  { name: "Spotify", icon: FaSpotify, href: "https://open.spotify.com/track/5Rc71zzdjggLCFDUkN6Any?si=0608a302bfc343b6" },
+  { name: "YouTube", icon: Youtube, href: "https://youtu.be/9XfYgXTgA40?list=RD9XfYgXTgA40" },
+  { name: "Spotify", icon: FaSpotify, href: "https://open.spotify.com/track/5siekKgzHGzDOgD5v0QsE9?si=e91c918ae7fa4b9d" },
 ]
 
 export function LatestReleaseSection() {
@@ -56,8 +56,8 @@ export function LatestReleaseSection() {
             {/* Album Art */}
             <div className="relative aspect-square max-w-md mx-auto lg:mx-0 overflow-hidden rounded-sm group">
               <Image
-                src="/images/chishamiso.jpg"
-                alt="Chishamiso Cover"
+                src="/images/nemazwi-edu.jpg"
+                alt="Nemazwi Edu Cover"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
@@ -67,10 +67,10 @@ export function LatestReleaseSection() {
             {/* Song Details */}
             <div className="text-center lg:text-left">
               <h3 className="font-serif text-3xl md:text-4xl text-ivory mb-2">
-                Chishamiso
+                Nemazwi Edu
               </h3>
               <p className="text-ivory/60 leading-relaxed max-w-md">
-                "Chishamiso" is a song of worship and daily gratitude, celebrating the wondrous power of God and giving thanks for the miraculous ways He moves in our lives.
+                "Nemazwi Edu" is a song of worship and daily gratitude, celebrating the wondrous power of God and giving thanks for the miraculous ways He moves in our lives.
               </p>
             </div>
 
@@ -99,7 +99,7 @@ export function LatestReleaseSection() {
                 <div className="w-full max-w-2xl shadow-2xl rounded-xl overflow-hidden bg-black/20">
                   {/* Spotify Embed */}
                   <iframe
-                    src={`https://open.spotify.com/embed/track/5Rc71zzdjggLCFDUkN6Any?utm_source=generator&theme=0`}
+                    src={`https://open.spotify.com/embed/track/5siekKgzHGzDOgD5v0QsE9?utm_source=generator&si=e91c918ae7fa4b9d`}
                     width="100%"
                     height="152"
                     frameBorder="0"

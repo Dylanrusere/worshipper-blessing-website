@@ -14,10 +14,11 @@ const albums = [
     title: "My Attestation",
     year: "2025",
     description: "A powerful collection of worship anthems declaring the holiness and majesty of God.",
-    coverImage: "/images/mwari-ngaakudzwe.jpeg",
+    coverImage: "/images/nemazwi-edu.jpg",
     albumSpotifyUrl: "https://open.spotify.com/album/43y2jZpPZpGz7rK4X2X6Xk", 
     tracks: [
-      { name: "Chishamiso", spotifyId: null, youtubeUrl: null },
+      { name: "Nemazwi Edu", spotifyId: "5siekKgzHGzDOgD5v0QsE9", youtubeUrl: null },
+      { name: "Chishamiso", spotifyId: "5Rc71zzdjggLCFDUkN6Any", youtubeUrl: null },
       { name: "Mwari Ngaakudzwe", spotifyId: "3jopujUNNNcYjBUHnDzJEJ", youtubeUrl: null },
       { name: "Hallowed Be Your Name", spotifyId: "57ycClB4V7hSBq1lhQvEU0", youtubeUrl: null },
       { name: "Vimba naJesu", spotifyId: "2Ut1HbXiy1YWXOYfhnqo0n", youtubeUrl: null },
